@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins';sans-serif;
+}
+
+body {
+  background: #EF97A3;
+  overflow: hidden;
+}
+
+.container {
+  max-width: 440px;
+  padding: 0 20px;
+  margin: 170px auto;
+}
+
+.wrapper {
+  width: 100%;
+  background: #fff;
+  border-radius: 5px;
+}
+
+.wrapper .title {
+  line-height: 90px;
+  background: #DF5C75;
+  text-align: center;
+  border-radius: 5px 5px 0 0;
+  font-size: 25px;
+  color: #fff;
+  font-weight: 600;
+}
+
+.wrapper form {
+  padding: 30px 25px 25px 25px;
+}
+
+.wrapper form .row {
+  height: 45px;
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.wrapper form .row input {
+  height: 100%;
+  width: 100%;
+  outline: none; /*no CSS remove o contorno (outline) que aparece em alguns elementos quando eles estão em foco (por exemplo, quando você clica ou navega com a tecla Tab em um <input> ou <button>).*/
+  padding-left: 60px;
+  border-radius: 5px;
+  border: 1px solid lightgrey;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+form .row input:focus {
+  border-color: #DF5C75;
+  box-shadow: inset 0px 0px 2px 2px #974f5c ;
+}
+
+.wrapper form .row i {
+  position: absolute; /*Tira o elemento do fluxo normal da página e posiciona ele de forma fixa em relação ao ancestral posicionado mais próximo (ou ao html se não houver).*/
+  width: 47px;
+  height: 100%;
+  color: #fff;
+  font-size: 18px;
+  background: #DF5C75;
+  border: 1px solid #DF5C75; /*Border define a borda do elemento.*/
+  border-radius: 5px 0 0 5px ; /*Border "radius" Controla o arredondamento dos cantos da borda.*/
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wrapper form .button input {
+  padding-left: 0px;
+  background: #DF5C75;
+  border: 1px solid #EF97A3;
+  cursor: pointer;
+  color: #fff;
+  font-weight: 500;
+  font-size: 20px;
+}
+
+form .button input:hover {
+  background: #a04152;
+}
+
+.wrapper form .signup-link {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.wrapper form .signup-link a {
+  color: #EF97A3;
+  text-decoration: none; /*Serve para remover qualquer decoração do texto, como sublinhado, linha sobre o texto ou linha no meio.*/
+}
+
+.wrapper form .signup-link a:hover {
+  text-decoration: underline;
+}
+
+.wrapper form .pass {
+  margin: 8px 0 20px 0;
+}
+
+.wrapper form .pass a {
+  color: #EF97A3;
+  font-size: 17px;
+  text-decoration: none;
+}
+
+.wrapper form .pass a:hover {
+  text-decoration: underline;
+}
+
+
+
